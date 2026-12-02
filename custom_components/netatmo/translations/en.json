@@ -47,6 +47,9 @@
     },
     "entity": {
         "binary_sensor": {
+            "boiler_status": {
+                "name": "Boiler"
+            },
             "furniture": {
                 "name": "Furniture"
             },
@@ -110,6 +113,9 @@
                     "unhealthy": "Unhealthy"
                 }
             },
+            "heating_power_request": {
+                "name": "Heating power request"
+            },
             "noise": {
                 "name": "Noise"
             },
@@ -130,6 +136,18 @@
             },
             "temp_trend": {
                 "name": "Temperature trend"
+            },
+            "therm_setpoint_mode": {
+                "name": "Setpoint mode",
+                "state": {
+                    "away": "Away",
+                    "hg": "Frost guard",
+                    "home": "Home",
+                    "manual": "Manual",
+                    "max": "Max",
+                    "off": "Off",
+                    "schedule": "Schedule"
+                }
             },
             "wifi_strength": {
                 "name": "Wi-Fi strength"
