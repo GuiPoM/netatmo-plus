@@ -4,6 +4,15 @@ All notable changes to Netatmo Plus are documented here.
 
 ---
 
+## [v2026.12.0b1] — 2026-12-02 *(beta)*
+
+### Changed
+- Based on Home Assistant 2026.12.0.
+- Adds upstream climate/camera updates, boiler status and climate sensors, and reconfiguration support.
+- Preserves Netatmo Plus climate attributes, camera floodlight, siren, and web-auth features.
+
+---
+
 ## [v2026.11.0] — 2026-11-05
 
 ### Changed
